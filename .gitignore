@@ -1,0 +1,14 @@
+# Generado por Spark / Hive
+notebooks/spark-warehouse/
+notebooks/metastore_db/
+notebooks/salida/
+notebooks/derby.log
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
