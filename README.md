@@ -195,7 +195,19 @@ docker compose --profile kafka down    # borrar contenedores (notebooks y datos 
 
 Lo que **no** cubre este entorno y es propio de Cloudera: Cloudera Manager (administración del clúster), Ranger y Atlas (seguridad y gobierno del dato), Impala y NiFi.
 
-11. [Para seguir aprendiendo en Microsoft Learn](#11-para-seguir-aprendiendo-en-microsoft-learn)
+## 11. Para seguir aprendiendo en Microsoft Learn
+
+Lo básico de Docker y el equivalente de este entorno en Microsoft Fabric:
+
+| Tema | Recurso |
+| --- | --- |
+| Docker | [Módulo: introducción a los contenedores Docker](https://learn.microsoft.com/training/modules/intro-to-docker-containers?wt.mc_id=studentamb_637257) |
+| Spark | [Módulo: usar Apache Spark en Microsoft Fabric](https://learn.microsoft.com/training/modules/use-apache-spark-work-files-lakehouse?wt.mc_id=studentamb_637257) |
+| Delta | [Módulo: trabajar con tablas Delta en Fabric](https://learn.microsoft.com/training/modules/work-delta-lake-tables-fabric?wt.mc_id=studentamb_637257) |
+| Streaming | [Módulo: eventstreams en tiempo real en Fabric](https://learn.microsoft.com/training/modules/explore-event-streams-microsoft-fabric?wt.mc_id=studentamb_637257) |
+| Fabric | [Ruta: implementar un lakehouse con Microsoft Fabric](https://learn.microsoft.com/training/paths/implement-lakehouse-microsoft-fabric?wt.mc_id=studentamb_637257) |
+
+<sub>Enlaces compartidos como Microsoft Learn Student Ambassador.</sub>
 
 ---
 
