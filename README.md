@@ -195,6 +195,8 @@ docker compose --profile kafka down    # borrar contenedores (notebooks y datos 
 
 Lo que **no** cubre este entorno y es propio de Cloudera: Cloudera Manager (administración del clúster), Ranger y Atlas (seguridad y gobierno del dato), Impala y NiFi.
 
+11. [Para seguir aprendiendo en Microsoft Learn](#11-para-seguir-aprendiendo-en-microsoft-learn)
+
 ---
 
 <sub>Proyecto de aprendizaje personal. Docker, Apache Spark, Hive, Kafka y Cloudera son marcas de sus respectivos propietarios.</sub>
